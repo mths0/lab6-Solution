@@ -55,7 +55,7 @@ public class EmployeeController {
         for (Employee employee : employees) {
             if (employee.getId().equals(id)) {
                 employees.remove(employee);
-                return ResponseEntity.status(HttpStatus.NO_CONTENT).body(new ApiResponse("Employee was deleted successfully"));
+                return ResponseEntity.status(HttpStatus.OK).body(new ApiResponse("Employee was deleted successfully"));
             }
         }
         return ResponseEntity.status(HttpStatus.NOT_FOUND).body(new ApiResponse("Employee was not found"));
