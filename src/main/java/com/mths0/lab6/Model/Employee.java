@@ -34,8 +34,8 @@ public class Employee {
 
     //? how to make sure input is int
     @NotNull(message = "age is required")
-    @Min(value = 25, message = "age must be over 25")
-    @PositiveOrZero(message = "age should be positive")
+    @Min(value = 26, message = "age must be over 26")
+    @Positive(message = "age should be positive")
     private int age;
 
     @NotBlank(message = "position is required")
