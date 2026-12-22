@@ -29,7 +29,7 @@ public class Employee {
     private String email;
 
     @NotBlank(message = "phone number is required")
-    @Pattern(regexp = "^05[0-9]{8}$", message = "phone number should start with 05 and contains 10 digits")
+    @Pattern(regexp = "^05[0-9]{8}$", message = "phone number should start with 05 and contains exactly 10 digits")
     private String phoneNumber;
 
     //? how to make sure input is int
