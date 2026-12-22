@@ -12,8 +12,8 @@ import java.time.LocalDate;
 @AllArgsConstructor
 public class Employee {
 
-    public static String supervisor = "supervisor";
-    public static String coordinator = "coordinator";
+    public final static String supervisor = "supervisor";
+    public final static String coordinator = "coordinator";
 
     @NotBlank(message = "id is required")
     @Length(min = 2, message = "id length should be at least 2")
